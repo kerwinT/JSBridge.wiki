@@ -4,7 +4,7 @@
 　　JSBridge在上面的基础上增加了动态注入的方式，动态注入方法并实现了function回调的方式。
 ##注入JSBridge:  
     JSBridgeClient.registerJSBridge(webView, new BridgeTest(), "__JSBridgeNative");  
-##在网页的末尾通知JSBridge注入:  
+##在每一个需要调用java方法的网页的末尾通知JSBridge注入:  
     <script>
     if (typeof(__JSBridgeNative) != "undefined" && typeof(__JSBridgeNative.linkBridge) != "undefined") {
          __JSBridgeNative.linkBridge();
